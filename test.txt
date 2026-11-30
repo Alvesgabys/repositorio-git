@@ -1,1 +1,2 @@
-ECHO est  ativado.
+Meu primeiro commit
+Joao pe de feijao 
